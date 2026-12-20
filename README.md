@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-
-**Zephyr-Lune/Zephyr-Lune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 <!--
+**Zephyr-Lune/Zephyr-Lune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
@@ -27,6 +27,6 @@ Here are some ideas to get you started:
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vue,java,spring,python,mysql,redis,docker,linux&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vue,java,go,python,mysql,postgres,redis,docker,kubernetes,linux&theme=dark" />
   </a>
 </p>

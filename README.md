@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 🌈 全栈工程师，代码狂热爱好者
 
-✉️ 邮箱：`zhangliang0231@gmail.com`
+✉️ 邮箱：`zhangliang0136@gmail.com`
 
 🌱 热爱可抵漫长探索，享受把想法一点点变成现实的过程。世界一直在变化，技术也没有终点，持续学习，在探索与实践中不断拓宽自己的边界，把每一份热爱写进代码里。
 

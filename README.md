@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Zephyr-Lune/Zephyr-Lune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -15,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# 👋 我是 Zhang Liang
+## 👋 我是 Zhang Liang
 
 🌈 全栈工程师，代码狂热爱好者
 
